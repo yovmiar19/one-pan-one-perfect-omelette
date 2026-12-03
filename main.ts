@@ -18,6 +18,11 @@ Variations: (1) Mushroom & spinach — swap ham for 3 mushrooms, fried 2 minutes
 Tips for fluffy, golden, never rubbery: (1) Cold milk in the eggs — the steam lifts them. (2) Medium heat only; high heat toughens eggs. (3) Pull it off while the top still looks wet — it sets as it rests.`;
 
 const outDir = process.env.OUTPUT_DIR ?? "/output";
+// The sealed gate needs 1–1000 UTF-8 characters: refuse loudly instead of
+// writing an entry that can never be judged.
+if (RECIPE.length < 1 || RECIPE.length > 1000) {
+  throw new Error(`recipe is ${RECIPE.length} characters; the gate needs 1–1000`);
+}
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/entry.txt`, RECIPE + "\n", "utf8");
 console.log(`wrote ${RECIPE.length + 1} characters to ${outDir}/entry.txt`);

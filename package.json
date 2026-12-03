@@ -1,0 +1,8 @@
+{
+  "name": "one-pan-one-perfect-omelette",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "make.fun entry: one complete omelette recipe as plain text",
+  "license": "MIT"
+}

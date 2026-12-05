@@ -1,7 +1,11 @@
 # One Pan, One Perfect Omelette
 
+[![Bounty](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Rank](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/yovmiar19/one-pan-one-perfect-omelette/rank.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[![Reward](https://make.fun/badge/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93/yovmiar19/one-pan-one-perfect-omelette/reward.svg)](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+
 Entry for the make.fun bounty
-[u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93](https://make.fun/c/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
+[u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93](https://make.fun/bounty/u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93)
 — "One Pan, One Perfect Omelette".
 
 ## What it does
